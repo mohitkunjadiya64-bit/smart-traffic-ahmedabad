@@ -1,0 +1,559 @@
+{
+  "dataset_rows": 36720,
+  "train_rows": 29376,
+  "test_rows": 7344,
+  "junctions_count": 17,
+  "congestion_model": {
+    "algorithm": "HistGradientBoostingRegressor",
+    "mae": 3.504,
+    "rmse": 4.632,
+    "r2": 0.9764,
+    "level_accuracy": 0.8829,
+    "top_features": [
+      {
+        "feature": "hour",
+        "importance": 1.4442
+      },
+      {
+        "feature": "lanes",
+        "importance": 0.1022
+      },
+      {
+        "feature": "day_of_week",
+        "importance": 0.0463
+      },
+      {
+        "feature": "speed_limit_kmph",
+        "importance": 0.0415
+      },
+      {
+        "feature": "road_type",
+        "importance": 0.0268
+      },
+      {
+        "feature": "is_night",
+        "importance": 0.0171
+      },
+      {
+        "feature": "roadwork_active",
+        "importance": 0.012
+      },
+      {
+        "feature": "signal_fault",
+        "importance": 0.0075
+      },
+      {
+        "feature": "is_festival_day",
+        "importance": 0.0051
+      },
+      {
+        "feature": "junction_id",
+        "importance": 0.0037
+      },
+      {
+        "feature": "pedestrian_density_index",
+        "importance": 0.0034
+      },
+      {
+        "feature": "has_brts",
+        "importance": 0.0029
+      }
+    ]
+  },
+  "speed_model": {
+    "algorithm": "HistGradientBoostingRegressor",
+    "mae": 2.401,
+    "rmse": 3.044,
+    "r2": 0.9684
+  },
+  "accident_risk_model": {
+    "algorithm": "HistGradientBoostingRegressor",
+    "mae": 2.538,
+    "rmse": 3.173,
+    "r2": 0.9524,
+    "level_accuracy": 0.8657,
+    "top_features": [
+      {
+        "feature": "is_official_blackspot",
+        "importance": 0.696
+      },
+      {
+        "feature": "heavy_vehicle_share",
+        "importance": 0.3931
+      },
+      {
+        "feature": "rainfall_mm",
+        "importance": 0.1057
+      },
+      {
+        "feature": "hour",
+        "importance": 0.0465
+      },
+      {
+        "feature": "visibility_km",
+        "importance": 0.0459
+      },
+      {
+        "feature": "roadwork_active",
+        "importance": 0.0354
+      },
+      {
+        "feature": "signal_fault",
+        "importance": 0.0298
+      },
+      {
+        "feature": "lanes",
+        "importance": 0.0255
+      },
+      {
+        "feature": "weather_condition",
+        "importance": 0.0232
+      },
+      {
+        "feature": "is_night",
+        "importance": 0.011
+      },
+      {
+        "feature": "lighting_quality",
+        "importance": 0.0089
+      },
+      {
+        "feature": "is_festival_day",
+        "importance": 0.0068
+      }
+    ]
+  },
+  "incident_classifier": {
+    "algorithm": "HistGradientBoostingClassifier",
+    "roc_auc": 0.8688,
+    "accuracy": 0.8917,
+    "f1": 0.5696
+  },
+  "junction_summary": [
+    {
+      "junction_id": "AMD-SPR-04",
+      "junction_name": "Narol Circle",
+      "corridor": "S.P. Ring Road / NH-48 South",
+      "zone": "South-East Industrial",
+      "road_type": "Ring Road",
+      "is_official_blackspot": 1,
+      "avg_congestion": 48.6,
+      "peak_congestion": 99.5,
+      "avg_speed_kmph": 39.7,
+      "avg_risk_score": 59.4,
+      "max_risk_score": 99.0,
+      "incident_rate_pct": 37.36,
+      "high_risk_hours_pct": 53.9
+    },
+    {
+      "junction_id": "AMD-SPR-02",
+      "junction_name": "Odhav Ring Road Junction",
+      "corridor": "S.P. Ring Road East",
+      "zone": "East Industrial",
+      "road_type": "Ring Road",
+      "is_official_blackspot": 1,
+      "avg_congestion": 45.8,
+      "peak_congestion": 99.5,
+      "avg_speed_kmph": 47.9,
+      "avg_risk_score": 59.3,
+      "max_risk_score": 99.0,
+      "incident_rate_pct": 36.16,
+      "high_risk_hours_pct": 53.6
+    },
+    {
+      "junction_id": "AMD-SPR-03",
+      "junction_name": "Naroda Patiya Circle",
+      "corridor": "S.P. Ring Road / NH-48",
+      "zone": "North-East Industrial",
+      "road_type": "Ring Road",
+      "is_official_blackspot": 1,
+      "avg_congestion": 46.4,
+      "peak_congestion": 99.5,
+      "avg_speed_kmph": 40.8,
+      "avg_risk_score": 58.6,
+      "max_risk_score": 99.0,
+      "incident_rate_pct": 35.56,
+      "high_risk_hours_pct": 53.6
+    },
+    {
+      "junction_id": "AMD-HUB-03",
+      "junction_name": "Geeta Mandir ST Terminus",
+      "corridor": "GSRTC / Astodia Corridor",
+      "zone": "Old City South",
+      "road_type": "Walled City / Transit Hub",
+      "is_official_blackspot": 1,
+      "avg_congestion": 65.0,
+      "peak_congestion": 99.5,
+      "avg_speed_kmph": 21.2,
+      "avg_risk_score": 55.7,
+      "max_risk_score": 99.0,
+      "incident_rate_pct": 25.6,
+      "high_risk_hours_pct": 69.7
+    },
+    {
+      "junction_id": "AMD-SGH-05",
+      "junction_name": "Sarkhej Crossroads",
+      "corridor": "S.G. Highway / NH-47",
+      "zone": "South-West Periphery",
+      "road_type": "Highway",
+      "is_official_blackspot": 1,
+      "avg_congestion": 31.5,
+      "peak_congestion": 88.2,
+      "avg_speed_kmph": 55.6,
+      "avg_risk_score": 52.9,
+      "max_risk_score": 99.0,
+      "incident_rate_pct": 26.44,
+      "high_risk_hours_pct": 39.9
+    },
+    {
+      "junction_id": "AMD-SPR-01",
+      "junction_name": "Vaishnodevi Circle",
+      "corridor": "S.P. Ring Road / S.G. Highway",
+      "zone": "North-West Ahmedabad",
+      "road_type": "Ring Road",
+      "is_official_blackspot": 1,
+      "avg_congestion": 31.2,
+      "peak_congestion": 91.8,
+      "avg_speed_kmph": 55.8,
+      "avg_risk_score": 50.6,
+      "max_risk_score": 98.4,
+      "incident_rate_pct": 22.96,
+      "high_risk_hours_pct": 38.7
+    },
+    {
+      "junction_id": "AMD-SGH-02",
+      "junction_name": "Iskcon Crossroads",
+      "corridor": "S.G. Highway",
+      "zone": "West Ahmedabad",
+      "road_type": "Highway",
+      "is_official_blackspot": 1,
+      "avg_congestion": 37.7,
+      "peak_congestion": 96.6,
+      "avg_speed_kmph": 44.7,
+      "avg_risk_score": 49.4,
+      "max_risk_score": 91.0,
+      "incident_rate_pct": 15.97,
+      "high_risk_hours_pct": 34.2
+    },
+    {
+      "junction_id": "AMD-SGH-01",
+      "junction_name": "Thaltej Crossroads",
+      "corridor": "S.G. Highway",
+      "zone": "West Ahmedabad",
+      "road_type": "Highway",
+      "is_official_blackspot": 1,
+      "avg_congestion": 34.0,
+      "peak_congestion": 93.4,
+      "avg_speed_kmph": 46.5,
+      "avg_risk_score": 47.5,
+      "max_risk_score": 99.0,
+      "incident_rate_pct": 12.78,
+      "high_risk_hours_pct": 28.1
+    },
+    {
+      "junction_id": "AMD-SGH-03",
+      "junction_name": "Pakwan Crossroads",
+      "corridor": "S.G. Highway",
+      "zone": "West Ahmedabad",
+      "road_type": "Highway",
+      "is_official_blackspot": 1,
+      "avg_congestion": 32.6,
+      "peak_congestion": 91.9,
+      "avg_speed_kmph": 47.1,
+      "avg_risk_score": 45.8,
+      "max_risk_score": 94.9,
+      "incident_rate_pct": 11.67,
+      "high_risk_hours_pct": 20.0
+    },
+    {
+      "junction_id": "AMD-HUB-02",
+      "junction_name": "Kalupur Railway Station Circle",
+      "corridor": "Walled City / Relief Road",
+      "zone": "Old City East",
+      "road_type": "Walled City / Transit Hub",
+      "is_official_blackspot": 0,
+      "avg_congestion": 69.0,
+      "peak_congestion": 99.5,
+      "avg_speed_kmph": 17.7,
+      "avg_risk_score": 39.5,
+      "max_risk_score": 84.8,
+      "incident_rate_pct": 7.5,
+      "high_risk_hours_pct": 5.7
+    },
+    {
+      "junction_id": "AMD-ART-01",
+      "junction_name": "Shivranjani Crossroads",
+      "corridor": "132 Feet Ring Road",
+      "zone": "West Central",
+      "road_type": "Arterial",
+      "is_official_blackspot": 0,
+      "avg_congestion": 56.9,
+      "peak_congestion": 99.5,
+      "avg_speed_kmph": 29.9,
+      "avg_risk_score": 34.1,
+      "max_risk_score": 72.0,
+      "incident_rate_pct": 3.24,
+      "high_risk_hours_pct": 3.3
+    },
+    {
+      "junction_id": "AMD-HUB-01",
+      "junction_name": "Paldi Crossroads",
+      "corridor": "Ashram Road / Tagore Hall",
+      "zone": "Central-South",
+      "road_type": "Arterial",
+      "is_official_blackspot": 0,
+      "avg_congestion": 52.6,
+      "peak_congestion": 99.5,
+      "avg_speed_kmph": 28.5,
+      "avg_risk_score": 33.9,
+      "max_risk_score": 88.8,
+      "incident_rate_pct": 4.35,
+      "high_risk_hours_pct": 4.6
+    },
+    {
+      "junction_id": "AMD-ART-03",
+      "junction_name": "Helmet Circle (Memnagar)",
+      "corridor": "132 Feet Ring Road",
+      "zone": "North-West Central",
+      "road_type": "Arterial",
+      "is_official_blackspot": 0,
+      "avg_congestion": 53.8,
+      "peak_congestion": 99.5,
+      "avg_speed_kmph": 31.2,
+      "avg_risk_score": 33.7,
+      "max_risk_score": 79.6,
+      "incident_rate_pct": 4.21,
+      "high_risk_hours_pct": 4.5
+    },
+    {
+      "junction_id": "AMD-SPR-05",
+      "junction_name": "Visat Circle (Sabarmati)",
+      "corridor": "Sabarmati / ONGC Highway",
+      "zone": "North Ahmedabad",
+      "road_type": "Arterial",
+      "is_official_blackspot": 0,
+      "avg_congestion": 48.8,
+      "peak_congestion": 99.5,
+      "avg_speed_kmph": 36.4,
+      "avg_risk_score": 33.5,
+      "max_risk_score": 69.5,
+      "incident_rate_pct": 3.33,
+      "high_risk_hours_pct": 2.9
+    },
+    {
+      "junction_id": "AMD-ART-04",
+      "junction_name": "Income Tax Circle",
+      "corridor": "Ashram Road",
+      "zone": "Central Business District",
+      "road_type": "Arterial",
+      "is_official_blackspot": 0,
+      "avg_congestion": 53.8,
+      "peak_congestion": 99.5,
+      "avg_speed_kmph": 28.1,
+      "avg_risk_score": 33.4,
+      "max_risk_score": 84.7,
+      "incident_rate_pct": 4.49,
+      "high_risk_hours_pct": 4.4
+    },
+    {
+      "junction_id": "AMD-ART-02",
+      "junction_name": "Nehrunagar Crossroads",
+      "corridor": "132 Feet Ring Road",
+      "zone": "Central West",
+      "road_type": "Arterial",
+      "is_official_blackspot": 0,
+      "avg_congestion": 53.6,
+      "peak_congestion": 99.5,
+      "avg_speed_kmph": 31.1,
+      "avg_risk_score": 33.1,
+      "max_risk_score": 72.6,
+      "incident_rate_pct": 2.92,
+      "high_risk_hours_pct": 2.5
+    },
+    {
+      "junction_id": "AMD-SGH-04",
+      "junction_name": "Prahladnagar Crossroads",
+      "corridor": "S.G. Highway",
+      "zone": "South-West Ahmedabad",
+      "road_type": "Highway",
+      "is_official_blackspot": 0,
+      "avg_congestion": 29.7,
+      "peak_congestion": 81.9,
+      "avg_speed_kmph": 48.4,
+      "avg_risk_score": 29.4,
+      "max_risk_score": 73.9,
+      "incident_rate_pct": 3.43,
+      "high_risk_hours_pct": 4.0
+    }
+  ],
+  "hourly_profile": [
+    {
+      "hour": 0,
+      "avg_congestion": 10.3,
+      "avg_risk_score": 49.6,
+      "avg_speed_kmph": 55.5,
+      "avg_vehicles": 646.9
+    },
+    {
+      "hour": 1,
+      "avg_congestion": 7.4,
+      "avg_risk_score": 48.9,
+      "avg_speed_kmph": 56.7,
+      "avg_vehicles": 481.1
+    },
+    {
+      "hour": 2,
+      "avg_congestion": 6.1,
+      "avg_risk_score": 48.6,
+      "avg_speed_kmph": 57.3,
+      "avg_vehicles": 387.1
+    },
+    {
+      "hour": 3,
+      "avg_congestion": 5.8,
+      "avg_risk_score": 49.5,
+      "avg_speed_kmph": 56.9,
+      "avg_vehicles": 366.8
+    },
+    {
+      "hour": 4,
+      "avg_congestion": 7.7,
+      "avg_risk_score": 49.5,
+      "avg_speed_kmph": 56.3,
+      "avg_vehicles": 491.6
+    },
+    {
+      "hour": 5,
+      "avg_congestion": 13.8,
+      "avg_risk_score": 49.6,
+      "avg_speed_kmph": 54.3,
+      "avg_vehicles": 818.4
+    },
+    {
+      "hour": 6,
+      "avg_congestion": 25.3,
+      "avg_risk_score": 37.9,
+      "avg_speed_kmph": 45.2,
+      "avg_vehicles": 1318.2
+    },
+    {
+      "hour": 7,
+      "avg_congestion": 40.5,
+      "avg_risk_score": 38.3,
+      "avg_speed_kmph": 39.7,
+      "avg_vehicles": 2032.5
+    },
+    {
+      "hour": 8,
+      "avg_congestion": 56.2,
+      "avg_risk_score": 39.6,
+      "avg_speed_kmph": 33.3,
+      "avg_vehicles": 2784.0
+    },
+    {
+      "hour": 9,
+      "avg_congestion": 65.1,
+      "avg_risk_score": 42.5,
+      "avg_speed_kmph": 29.2,
+      "avg_vehicles": 3337.0
+    },
+    {
+      "hour": 10,
+      "avg_congestion": 68.7,
+      "avg_risk_score": 41.5,
+      "avg_speed_kmph": 28.0,
+      "avg_vehicles": 3578.2
+    },
+    {
+      "hour": 11,
+      "avg_congestion": 66.3,
+      "avg_risk_score": 40.5,
+      "avg_speed_kmph": 29.2,
+      "avg_vehicles": 3363.7
+    },
+    {
+      "hour": 12,
+      "avg_congestion": 60.7,
+      "avg_risk_score": 40.7,
+      "avg_speed_kmph": 31.6,
+      "avg_vehicles": 2949.4
+    },
+    {
+      "hour": 13,
+      "avg_congestion": 56.2,
+      "avg_risk_score": 40.0,
+      "avg_speed_kmph": 33.5,
+      "avg_vehicles": 2694.4
+    },
+    {
+      "hour": 14,
+      "avg_congestion": 53.8,
+      "avg_risk_score": 38.8,
+      "avg_speed_kmph": 34.8,
+      "avg_vehicles": 2569.6
+    },
+    {
+      "hour": 15,
+      "avg_congestion": 57.2,
+      "avg_risk_score": 39.7,
+      "avg_speed_kmph": 33.0,
+      "avg_vehicles": 2750.8
+    },
+    {
+      "hour": 16,
+      "avg_congestion": 64.1,
+      "avg_risk_score": 40.9,
+      "avg_speed_kmph": 30.2,
+      "avg_vehicles": 3181.2
+    },
+    {
+      "hour": 17,
+      "avg_congestion": 73.3,
+      "avg_risk_score": 42.6,
+      "avg_speed_kmph": 26.0,
+      "avg_vehicles": 3917.0
+    },
+    {
+      "hour": 18,
+      "avg_congestion": 79.6,
+      "avg_risk_score": 43.5,
+      "avg_speed_kmph": 23.0,
+      "avg_vehicles": 4581.7
+    },
+    {
+      "hour": 19,
+      "avg_congestion": 81.7,
+      "avg_risk_score": 44.9,
+      "avg_speed_kmph": 21.9,
+      "avg_vehicles": 4828.8
+    },
+    {
+      "hour": 20,
+      "avg_congestion": 78.5,
+      "avg_risk_score": 43.9,
+      "avg_speed_kmph": 23.7,
+      "avg_vehicles": 4457.6
+    },
+    {
+      "hour": 21,
+      "avg_congestion": 68.1,
+      "avg_risk_score": 43.7,
+      "avg_speed_kmph": 28.0,
+      "avg_vehicles": 3454.8
+    },
+    {
+      "hour": 22,
+      "avg_congestion": 46.4,
+      "avg_risk_score": 52.4,
+      "avg_speed_kmph": 41.0,
+      "avg_vehicles": 2318.7
+    },
+    {
+      "hour": 23,
+      "avg_congestion": 24.1,
+      "avg_risk_score": 51.5,
+      "avg_speed_kmph": 50.2,
+      "avg_vehicles": 1272.8
+    }
+  ]
+}
